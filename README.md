@@ -4,6 +4,8 @@ This repository holds EtherOS styling packs for [https://techblock.top/etheros/]
 
 Import a pack in EtherOS from **MCP & Tutorials → App & Element Designer → Import Styling**.
 
+On this GitHub copy, the EtherWallet images in `overlays/etherwallet/` and `docs/etherwallet/tutorial.mp4` are not uploaded yet. The styling JSON does not need them.
+
 ## Tree
 
 ```text
