@@ -1,8 +1,18 @@
-# EtherOS stylings
+# Styling packs
 
-This folder holds every EtherOS styling pack for the project. EtherWallet is the first pack. Add the next look as its own folder beside it.
+Every EtherOS styling lives here, one folder per pack. EtherWallet is the first pack. Add the next look beside it. Do not put import files in the repository root.
 
 Each pack is one EtherOS import file in the `etheros-styling-v1` format. Import that JSON in EtherOS from **MCP & Tutorials → App & Element Designer → Import Styling**.
+
+## Pack folder
+
+```text
+stylings/<pack-name>/
+  README.md
+  <pack-name>.etheros-styling.json
+```
+
+Use the same short lowercase name for the folder and the JSON file.
 
 ## Packs
 
@@ -22,7 +32,7 @@ Each pack is one EtherOS import file in the `etheros-styling-v1` format. Import 
    - Put one design object under `designs` for each EtherOS app id.
    - Use a `#RRGGBB` accent, a supported surface tone, corner radius, and density.
    - Keep banners at 180 characters or fewer, and titles at 80 characters or fewer.
-5. Add the pack to `stylings/catalog.json`.
+5. Add the pack to `stylings/catalog.json` and to the pack table in the repository `README.md`.
 6. Validate it:
 
 ```bash
@@ -30,6 +40,8 @@ python3 scripts/validate_styling.py stylings/night-market/night-market.etheros-s
 ```
 
 7. Import the JSON in EtherOS and open each restyled window.
+
+If the pack needs custom screens or generated art, put those files in `overlays/<pack-name>/`. If it needs a guide or a video, put them in `docs/<pack-name>/`.
 
 The starter file is `stylings/_template/template.etheros-styling.json`. It is a valid import, and it is only a starting point.
 
@@ -63,4 +75,4 @@ Style values cannot use `url()`, `data:`, `javascript:`, or `!important`. Keep e
 
 ## What a styling file changes
 
-An EtherOS styling file restyles native app windows: accent, surface, corners, density, title, banner, highlights, element overrides, and custom chips. Generated artwork and a full custom overlay stay in their own folders, such as `etherwallet/`.
+An EtherOS styling file restyles native app windows: accent, surface, corners, density, title, banner, highlights, element overrides, and custom chips. Generated artwork and a full custom overlay stay in `overlays/<pack-name>/`.

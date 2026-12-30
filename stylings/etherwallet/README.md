@@ -19,4 +19,4 @@ Validate before import:
 python3 scripts/validate_styling.py stylings/etherwallet/etherwallet.etheros-styling.json
 ```
 
-The generated wallet art and the full EtherWallet overlay stay in `etherwallet/`. This JSON is the file EtherOS imports.
+The generated wallet art and the full EtherWallet overlay stay in `overlays/etherwallet/`. The walkthrough is `docs/etherwallet/GUIDE.md`. This JSON is the file EtherOS imports.

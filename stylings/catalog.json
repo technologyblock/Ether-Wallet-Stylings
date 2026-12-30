@@ -6,6 +6,8 @@
       "id": "etherwallet",
       "name": "EtherWallet",
       "file": "stylings/etherwallet/etherwallet.etheros-styling.json",
+      "overlay": "overlays/etherwallet/",
+      "docs": "docs/etherwallet/",
       "apps": ["wallet", "uniswap", "bridge", "privacy"],
       "summary": "Cyan accent, dark surfaces, and safety banners for the EtherWallet windows."
     }
