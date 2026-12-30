@@ -6,18 +6,20 @@ It has its own controls, token art, review screens, and safety checks. The tutor
 
 The full walkthrough is in [GUIDE.md](GUIDE.md).
 
+This GitHub copy includes the styling packs, the EtherWallet overlay source, the guides, and the recorders. The wallet artwork (`etherwallet/icon.jpg`, `bg.jpg`, `eth.jpg`, `usdc.jpg`, `base.jpg`) and the tutorial video (`docs/etherwallet-tutorial.mp4`) are not in this repository yet. The styling JSON does not need those files.
+
 ## What is in this repository
 
 | Path | Purpose |
 | --- | --- |
 | `etherwallet/overlay.js` | EtherWallet interface: home, Send, Receive, Swap, Bridge, Guard, review, sign, and done screens |
 | `etherwallet/overlay.css` | EtherWallet layout, colors, and motion |
-| `etherwallet/icon.jpg`, `bg.jpg`, `eth.jpg`, `usdc.jpg`, `base.jpg` | Generated wallet icon, background, and token art |
+| `etherwallet/icon.jpg`, `bg.jpg`, `eth.jpg`, `usdc.jpg`, `base.jpg` | Generated wallet icon, background, and token art. Not uploaded to this GitHub copy yet |
 | `stylings/` | EtherOS styling packs. EtherWallet is the first pack; add more beside it |
 | `stylings/etherwallet/etherwallet.etheros-styling.json` | EtherOS styling file you can import |
 | `scripts/validate_styling.py` | Checks a styling file before import |
 | `scripts/record_etherwallet.py` | Records the live 9:16 EtherWallet tutorial |
-| `docs/etherwallet-tutorial.mp4` | Finished 1080x1920 tutorial with narration and a light music bed |
+| `docs/etherwallet-tutorial.mp4` | Finished 1080x1920 tutorial with narration and a light music bed. Not uploaded to this GitHub copy yet |
 | `scripts/record_mobile.py`, `scripts/record_promo.py` | Earlier EtherOS design recorders |
 
 ## Tutorial
