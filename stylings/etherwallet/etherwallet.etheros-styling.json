@@ -1,0 +1,169 @@
+{
+  "format": "etheros-styling-v1",
+  "exportedAt": "2026-12-30T15:20:00.000Z",
+  "app": "EtherOS",
+  "scope": "all",
+  "designs": {
+    "wallet": {
+      "appId": "wallet",
+      "accentHex": "#0E7490",
+      "surfaceTone": "obsidian",
+      "cornerRadius": "soft",
+      "density": "comfortable",
+      "customTitle": "EtherWallet",
+      "bannerText": "Review every permission. Approve only the tokens and amount this action needs.",
+      "elementHighlights": {
+        "headerBar": true,
+        "buttonsOutline": true,
+        "cardBorders": true
+      },
+      "customElements": [
+        {
+          "id": "ew-exact-spend",
+          "kind": "badge",
+          "text": "Exact spend",
+          "styles": {
+            "color": "#9FF7FF",
+            "background-color": "#081828",
+            "border-color": "#67E8F9",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px",
+            "letter-spacing": "0.04em"
+          }
+        },
+        {
+          "id": "ew-slippage-lock",
+          "kind": "badge",
+          "text": "Slippage lock",
+          "styles": {
+            "color": "#E4DEFF",
+            "background-color": "#12102A",
+            "border-color": "#8B7CFF",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px",
+            "letter-spacing": "0.04em"
+          }
+        },
+        {
+          "id": "ew-chain-check",
+          "kind": "badge",
+          "text": "Chain check",
+          "styles": {
+            "color": "#C8FFE8",
+            "background-color": "#06241C",
+            "border-color": "#34D399",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px",
+            "letter-spacing": "0.04em"
+          }
+        },
+        {
+          "id": "ew-wallet-note",
+          "kind": "note",
+          "text": "A send moves value. It does not approve a contract to spend your tokens.",
+          "styles": {
+            "color": "#FFE7B0",
+            "background-color": "#2A1C08",
+            "border-color": "#F59E0B",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px"
+          }
+        }
+      ]
+    },
+    "uniswap": {
+      "appId": "uniswap",
+      "accentHex": "#0E7490",
+      "surfaceTone": "midnight",
+      "cornerRadius": "soft",
+      "density": "comfortable",
+      "customTitle": "EtherWallet Swap",
+      "bannerText": "Slippage lock keeps a minimum. If the fill would land below it, the swap should fail.",
+      "elementHighlights": {
+        "headerBar": true,
+        "buttonsOutline": true,
+        "cardBorders": true
+      },
+      "customElements": [
+        {
+          "id": "ew-swap-lock",
+          "kind": "card",
+          "text": "Minimum received stays locked for this swap. A worse fill should fail instead of settling.",
+          "styles": {
+            "color": "#E4EEFF",
+            "background-color": "#0C1329",
+            "border-color": "#67E8F9",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "16px",
+            "padding": "10px 12px"
+          }
+        }
+      ]
+    },
+    "bridge": {
+      "appId": "bridge",
+      "accentHex": "#0E7490",
+      "surfaceTone": "obsidian",
+      "cornerRadius": "soft",
+      "density": "comfortable",
+      "customTitle": "EtherWallet Bridge",
+      "bannerText": "Chain check: Ether on Ethereum is not the same balance as Ether on Base.",
+      "elementHighlights": {
+        "headerBar": true,
+        "buttonsOutline": true,
+        "cardBorders": true
+      },
+      "customElements": [
+        {
+          "id": "ew-bridge-note",
+          "kind": "note",
+          "text": "Confirm the destination chain before you sign. Funds arrive on that chain only.",
+          "styles": {
+            "color": "#C8FFE8",
+            "background-color": "#06241C",
+            "border-color": "#34D399",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px"
+          }
+        }
+      ]
+    },
+    "privacy": {
+      "appId": "privacy",
+      "accentHex": "#0E7490",
+      "surfaceTone": "midnight",
+      "cornerRadius": "soft",
+      "density": "comfortable",
+      "customTitle": "EtherWallet Guard",
+      "bannerText": "Unlimited approvals are the risk. A scoped cap limits what a contract can take.",
+      "elementHighlights": {
+        "headerBar": true,
+        "buttonsOutline": true,
+        "cardBorders": true
+      },
+      "customElements": [
+        {
+          "id": "ew-guard-note",
+          "kind": "card",
+          "text": "Revoking sets the allowance back to zero, so that contract can no longer spend this token.",
+          "styles": {
+            "color": "#F6F8FF",
+            "background-color": "#0C1329",
+            "border-color": "#8B7CFF",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "16px",
+            "padding": "10px 12px"
+          }
+        }
+      ]
+    }
+  },
+  "css": "[data-os-app-id=\"wallet\"] {\n  --etheros-accent: #0E7490;\n  --etheros-radius: 16px;\n}\n\n[data-os-app-id=\"wallet\"] [data-custom-el-id=\"ew-exact-spend\"] {\n  color: #9FF7FF;\n  background-color: #081828;\n  border-color: #67E8F9;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 12px;\n  letter-spacing: 0.04em;\n}\n\n[data-os-app-id=\"wallet\"] [data-custom-el-id=\"ew-slippage-lock\"] {\n  color: #E4DEFF;\n  background-color: #12102A;\n  border-color: #8B7CFF;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 12px;\n  letter-spacing: 0.04em;\n}\n\n[data-os-app-id=\"wallet\"] [data-custom-el-id=\"ew-chain-check\"] {\n  color: #C8FFE8;\n  background-color: #06241C;\n  border-color: #34D399;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 12px;\n  letter-spacing: 0.04em;\n}\n\n[data-os-app-id=\"wallet\"] [data-custom-el-id=\"ew-wallet-note\"] {\n  color: #FFE7B0;\n  background-color: #2A1C08;\n  border-color: #F59E0B;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 12px;\n}\n\n[data-os-app-id=\"uniswap\"] {\n  --etheros-accent: #0E7490;\n  --etheros-radius: 16px;\n}\n\n[data-os-app-id=\"uniswap\"] [data-custom-el-id=\"ew-swap-lock\"] {\n  color: #E4EEFF;\n  background-color: #0C1329;\n  border-color: #67E8F9;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 16px;\n  padding: 10px 12px;\n}\n\n[data-os-app-id=\"bridge\"] {\n  --etheros-accent: #0E7490;\n  --etheros-radius: 16px;\n}\n\n[data-os-app-id=\"bridge\"] [data-custom-el-id=\"ew-bridge-note\"] {\n  color: #C8FFE8;\n  background-color: #06241C;\n  border-color: #34D399;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 12px;\n}\n\n[data-os-app-id=\"privacy\"] {\n  --etheros-accent: #0E7490;\n  --etheros-radius: 16px;\n}\n\n[data-os-app-id=\"privacy\"] [data-custom-el-id=\"ew-guard-note\"] {\n  color: #F6F8FF;\n  background-color: #0C1329;\n  border-color: #8B7CFF;\n  border-width: 1px;\n  border-style: solid;\n  border-radius: 16px;\n  padding: 10px 12px;\n}"
+}

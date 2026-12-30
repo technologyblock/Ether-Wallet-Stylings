@@ -1,0 +1,37 @@
+{
+  "format": "etheros-styling-v1",
+  "exportedAt": "2026-12-30T00:00:00.000Z",
+  "app": "EtherOS",
+  "scope": "all",
+  "designs": {
+    "wallet": {
+      "appId": "wallet",
+      "accentHex": "#0E7490",
+      "surfaceTone": "obsidian",
+      "cornerRadius": "soft",
+      "density": "comfortable",
+      "customTitle": "New Styling",
+      "bannerText": "Replace this banner with the note this styling should keep on screen.",
+      "elementHighlights": {
+        "headerBar": true,
+        "buttonsOutline": true,
+        "cardBorders": true
+      },
+      "customElements": [
+        {
+          "id": "pack-note",
+          "kind": "badge",
+          "text": "New look",
+          "styles": {
+            "color": "#9FF7FF",
+            "background-color": "#081828",
+            "border-color": "#67E8F9",
+            "border-width": "1px",
+            "border-style": "solid",
+            "border-radius": "12px"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "project": "EtherOS stylings",
+  "format": "etheros-styling-v1",
+  "packs": [
+    {
+      "id": "etherwallet",
+      "name": "EtherWallet",
+      "file": "stylings/etherwallet/etherwallet.etheros-styling.json",
+      "apps": ["wallet", "uniswap", "bridge", "privacy"],
+      "summary": "Cyan accent, dark surfaces, and safety banners for the EtherWallet windows."
+    }
+  ]
+}
