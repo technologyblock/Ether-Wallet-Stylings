@@ -4,6 +4,8 @@ This guide covers the EtherWallet interface, the EtherOS styling import, the liv
 
 EtherOS runs at [https://techblock.top/etheros/](https://techblock.top/etheros/).
 
+The wallet artwork and `docs/etherwallet-tutorial.mp4` are not in this GitHub copy yet. The styling import does not need them.
+
 ## 1. Boot a demonstration session
 
 1. Open EtherOS and press **Turn On**.
@@ -146,7 +148,7 @@ The recorder:
 
 The take is 540x960. Scale it to 1080x1920 for the published 9:16 master.
 
-The finished tutorial in this repository is `docs/etherwallet-tutorial.mp4`. It runs about 167 seconds, with narration and a light music bed. The demonstration phrase is blurred while that screen is visible.
+The finished tutorial is `docs/etherwallet-tutorial.mp4`. It runs about 167 seconds, with narration and a light music bed. The demonstration phrase is blurred while that screen is visible. That video is not in this GitHub copy yet.
 
 Revoke the MCP session when the recording is finished. Do not save the session token in the repository.
 
@@ -156,8 +158,8 @@ Revoke the MCP session when the recording is finished. Do not save the session t
 etherwallet/
   overlay.js                         EtherWallet screens and controls
   overlay.css                        EtherWallet overlay styling
-  icon.jpg, bg.jpg                   Wallet icon and background
-  eth.jpg, usdc.jpg, base.jpg        Token art
+  icon.jpg, bg.jpg                   Wallet icon and background, not in this GitHub copy yet
+  eth.jpg, usdc.jpg, base.jpg        Token art, not in this GitHub copy yet
 stylings/
   README.md                          How to add another EtherOS styling
   catalog.json                       List of styling packs
@@ -169,7 +171,7 @@ scripts/
   record_mobile.py                   Earlier mobile wallet recorder
   record_promo.py                    Earlier EtherOS design promo recorder
 docs/
-  etherwallet-tutorial.mp4           Finished tutorial
+  etherwallet-tutorial.mp4           Finished tutorial, not in this GitHub copy yet
 GUIDE.md                             This guide
 README.md                            Project overview
 ```
