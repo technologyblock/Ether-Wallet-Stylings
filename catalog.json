@@ -1,0 +1,24 @@
+{
+  "project": "EtherOS stylings",
+  "format": "etheros-styling-v1",
+  "packs": [
+    {
+      "id": "etherwallet",
+      "name": "EtherWallet",
+      "folder": "etherwallet.etheros-styling",
+      "file": "etherwallet.etheros-styling/etherwallet.etheros-styling.json",
+      "overlay": "etherwallet.etheros-styling/overlays/",
+      "docs": "etherwallet.etheros-styling/docs/",
+      "apps": ["wallet", "uniswap", "bridge", "privacy"],
+      "summary": "Cyan accent, dark surfaces, and safety banners for the EtherWallet windows."
+    },
+    {
+      "id": "techblock-domains",
+      "name": "Tech Block Domains",
+      "folder": "techblock-domains.etheros-styling",
+      "file": "techblock-domains.etheros-styling/techblock-domains.etheros-styling.json",
+      "apps": ["domains", "email", "browser"],
+      "summary": "Emerald styling for Domains, Email, and the Web3 Browser."
+    }
+  ]
+}

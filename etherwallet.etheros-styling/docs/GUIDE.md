@@ -17,12 +17,12 @@ On a narrow screen, EtherOS uses the mobile layout. The tutorial recorder uses a
 
 ## 2. Import the EtherWallet styling
 
-The file to import is `stylings/etherwallet/etherwallet.etheros-styling.json`. Other EtherOS looks live in `stylings/` as separate packs. See [stylings/README.md](../../stylings/README.md) to add one.
+The file to import is `etherwallet.etheros-styling/etherwallet.etheros-styling.json`. Other EtherOS looks live in their own top-level folders in this repository. See [README.md](../../README.md) to add one.
 
 1. Open **MCP & Tutorials** from the desktop or the mobile dock.
 2. Open **App & Element Designer**.
 3. Click **Import Styling**.
-4. Choose `stylings/etherwallet/etherwallet.etheros-styling.json`.
+4. Choose `etherwallet.etheros-styling/etherwallet.etheros-styling.json`.
 5. EtherOS merges the file and reports that the styling file was imported.
 
 Then open these windows and confirm the new titles:
@@ -47,7 +47,7 @@ Import again whenever you want that look back. **Download Styling File** in the 
 
 ## 3. Use the EtherWallet overlay
 
-The recorder mounts the full EtherWallet interface from `overlays/etherwallet/overlay.js` and `overlays/etherwallet/overlay.css`, with the generated art in the same folder.
+The recorder mounts the full EtherWallet interface from `etherwallet.etheros-styling/overlays/overlay.js` and `etherwallet.etheros-styling/overlays/overlay.css`, with the generated art in the same folder.
 
 Home shows:
 
@@ -146,28 +146,29 @@ The recorder:
 
 The take is 540x960. Scale it to 1080x1920 for the published 9:16 master.
 
-The finished tutorial in this repository is `docs/etherwallet/tutorial.mp4`. It runs about 167 seconds, with narration and a light music bed. The demonstration phrase is blurred while that screen is visible.
+The finished tutorial is `etherwallet.etheros-styling/docs/tutorial.mp4` (not uploaded to this GitHub copy yet). It runs about 167 seconds, with narration and a light music bed. The demonstration phrase is blurred while that screen is visible.
 
 Revoke the MCP session when the recording is finished. Do not save the session token in the repository.
 
 ## 6. Repository map
 
 ```text
-stylings/
-  README.md                          How to add another EtherOS styling
-  catalog.json                       List of styling packs
-  etherwallet/                       EtherWallet import pack
-  _template/                         Starter pack to copy
-overlays/
-  etherwallet/
+etherwallet.etheros-styling/
+  README.md                          Pack overview
+  etherwallet.etheros-styling.json   EtherWallet import file
+  overlays/
     overlay.js                       EtherWallet screens and controls
     overlay.css                      EtherWallet overlay styling
-    icon.jpg, bg.jpg                 Wallet icon and background
-    eth.jpg, usdc.jpg, base.jpg      Token art
-docs/
-  etherwallet/
+    icon.jpg, bg.jpg                 Wallet icon and background (not uploaded yet)
+    eth.jpg, usdc.jpg, base.jpg      Token art (not uploaded yet)
+  docs/
     GUIDE.md                         This guide
-    tutorial.mp4                     Finished tutorial
+    tutorial.mp4                     Finished tutorial (not uploaded yet)
+techblock-domains.etheros-styling/
+  README.md                          Pack overview
+  techblock-domains.etheros-styling.json
+_template/                           Starter pack to copy
+catalog.json                         List of styling packs
 scripts/
   validate_styling.py                Checks a styling file before import
   record/
